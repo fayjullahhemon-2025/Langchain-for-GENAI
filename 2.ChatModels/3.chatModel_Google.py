@@ -1,0 +1,13 @@
+from langchain_google_genai import ChatGoogleGenerativeAI
+
+from dotenv import load_dotenv
+
+load_dotenv()
+model = ChatGoogleGenerativeAI(model='gemini-3.8-flash')
+
+result = model.invoke('what is the capital of BD')
+# result = model.invoke('What is the name of current pm of bd')
+# result = model.invoke('What is the name of current pm of bd')
+# result = model.invoke('What is the name of current pm of bd')
+
+print(result.text);
